@@ -1,0 +1,14 @@
+patient_id,age,gender,weight_kg,blood_pressure,hospital
+P001,25.0,Female,60.5,120,Hospital A
+P002,34.0,Male,75.2,130,Hospital B
+P003,45.0,Female,68.0,118,Hospital A
+P004,29.0,Male,82.4,140,Hospital C
+P005,,Female,55.3,125,Hospital B
+P006,52.0,Male,,135,Hospital A
+P007,41.0,Female,71.5,122,Hospital C
+P008,38.0,Male,78.2,128,Hospital B
+P009,150.0,Female,65.0,500,Hospital A
+P010,27.0,Male,90.1,115,Hospital C
+P011,34.0,Female,75.2,130,Hospital B
+P012,60.0,Female,63.8,119,Hospital A
+P002,34.0,Unknown,75.2,130,Hospital B

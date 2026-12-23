@@ -1,0 +1,223 @@
+{
+    "report_metadata": {
+        "project": "Python Dataset Quality Auditor",
+        "generated_at": "2026-12-23T16:38:16.884383",
+        "report_format": "JSON"
+    },
+    "audit_results": {
+        "dataset_inspection": {
+            "total_rows": 13,
+            "total_columns": 6,
+            "column_names": [
+                "patient_id",
+                "age",
+                "gender",
+                "weight_kg",
+                "blood_pressure",
+                "hospital"
+            ],
+            "data_types": {
+                "patient_id": "object",
+                "age": "float64",
+                "gender": "object",
+                "weight_kg": "float64",
+                "blood_pressure": "int64",
+                "hospital": "object"
+            },
+            "memory_usage_bytes": 2606,
+            "unique_values": {
+                "patient_id": 12,
+                "age": 10,
+                "gender": 3,
+                "weight_kg": 10,
+                "blood_pressure": 11,
+                "hospital": 3
+            },
+            "empty_columns": []
+        },
+        "missing_values": {
+            "missing_counts": {
+                "patient_id": 0,
+                "age": 1,
+                "gender": 0,
+                "weight_kg": 1,
+                "blood_pressure": 0,
+                "hospital": 0
+            },
+            "missing_percentages": {
+                "patient_id": 0.0,
+                "age": 7.6923076923076925,
+                "gender": 0.0,
+                "weight_kg": 7.6923076923076925,
+                "blood_pressure": 0.0,
+                "hospital": 0.0
+            },
+            "columns_with_missing": [
+                "age",
+                "weight_kg"
+            ],
+            "total_missing_cells": 2,
+            "total_cells": 78,
+            "completeness_percentage": 97.43589743589743
+        },
+        "duplicates": {
+            "exact_duplicate_count": 0,
+            "exact_duplicate_records": [],
+            "identifier_results": {
+                "patient_id": {
+                    "duplicate_count": 1,
+                    "duplicate_values": {
+                        "P002": 2
+                    },
+                    "duplicate_records": [
+                        {
+                            "patient_id": "P002",
+                            "age": 34.0,
+                            "gender": "Male",
+                            "weight_kg": 75.2,
+                            "blood_pressure": 130,
+                            "hospital": "Hospital B"
+                        },
+                        {
+                            "patient_id": "P002",
+                            "age": 34.0,
+                            "gender": "Unknown",
+                            "weight_kg": 75.2,
+                            "blood_pressure": 130,
+                            "hospital": "Hospital B"
+                        }
+                    ]
+                }
+            }
+        },
+        "schema_validation": {
+            "missing_columns": [],
+            "unexpected_columns": [],
+            "datatype_results": {
+                "patient_id": {
+                    "expected_type": "object",
+                    "actual_type": "object",
+                    "matches": true
+                },
+                "age": {
+                    "expected_type": "float64",
+                    "actual_type": "float64",
+                    "matches": true
+                },
+                "gender": {
+                    "expected_type": "object",
+                    "actual_type": "object",
+                    "matches": true
+                },
+                "weight_kg": {
+                    "expected_type": "float64",
+                    "actual_type": "float64",
+                    "matches": true
+                },
+                "blood_pressure": {
+                    "expected_type": "int64",
+                    "actual_type": "int64",
+                    "matches": true
+                },
+                "hospital": {
+                    "expected_type": "object",
+                    "actual_type": "object",
+                    "matches": true
+                }
+            },
+            "invalid_datatypes": [],
+            "schema_valid": true
+        },
+        "outlier_detection": {
+            "numerical_columns": [
+                "age",
+                "weight_kg",
+                "blood_pressure"
+            ],
+            "outlier_results": {
+                "age": {
+                    "q1": 32.75,
+                    "q3": 46.75,
+                    "iqr": 14.0,
+                    "lower_bound": 11.75,
+                    "upper_bound": 67.75,
+                    "outlier_count": 1,
+                    "outlier_percentage": 8.333333333333332,
+                    "outlier_values": [
+                        150.0
+                    ]
+                },
+                "weight_kg": {
+                    "q1": 64.7,
+                    "q3": 75.95,
+                    "iqr": 11.25,
+                    "lower_bound": 47.825,
+                    "upper_bound": 92.825,
+                    "outlier_count": 0,
+                    "outlier_percentage": 0.0,
+                    "outlier_values": []
+                },
+                "blood_pressure": {
+                    "q1": 120.0,
+                    "q3": 130.0,
+                    "iqr": 10.0,
+                    "lower_bound": 105.0,
+                    "upper_bound": 145.0,
+                    "outlier_count": 1,
+                    "outlier_percentage": 7.6923076923076925,
+                    "outlier_values": [
+                        500
+                    ]
+                }
+            }
+        },
+        "value_validation": {
+            "validation_results": {
+                "age": {
+                    "invalid_count": 1,
+                    "invalid_rows": [
+                        8
+                    ],
+                    "invalid_values": [
+                        150.0
+                    ],
+                    "is_valid": false
+                },
+                "weight_kg": {
+                    "invalid_count": 0,
+                    "invalid_rows": [],
+                    "invalid_values": [],
+                    "is_valid": true
+                },
+                "blood_pressure": {
+                    "invalid_count": 1,
+                    "invalid_rows": [
+                        8
+                    ],
+                    "invalid_values": [
+                        500
+                    ],
+                    "is_valid": false
+                },
+                "gender": {
+                    "invalid_count": 1,
+                    "invalid_rows": [
+                        12
+                    ],
+                    "invalid_values": [
+                        "Unknown"
+                    ],
+                    "is_valid": false
+                },
+                "hospital": {
+                    "invalid_count": 0,
+                    "invalid_rows": [],
+                    "invalid_values": [],
+                    "is_valid": true
+                }
+            },
+            "total_invalid_values": 3,
+            "overall_valid": false
+        }
+    }
+}

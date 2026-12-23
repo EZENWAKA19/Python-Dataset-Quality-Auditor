@@ -1,0 +1,49 @@
+=================================================================
+PYTHON DATASET QUALITY AUDIT REPORT
+=================================================================
+Generated at: 2026-12-23T16:38:16.886860
+
+1. DATASET OVERVIEW
+-----------------------------------------------------------------
+Total rows: 13
+Total columns: 6
+Memory usage: 2606 bytes
+
+2. MISSING VALUE ANALYSIS
+-----------------------------------------------------------------
+Total missing cells: 2
+Completeness: 97.44%
+
+3. DUPLICATE ANALYSIS
+-----------------------------------------------------------------
+Exact duplicate records: 0
+
+Repeated patient_id occurrences: 1
+
+4. SCHEMA VALIDATION
+-----------------------------------------------------------------
+Schema valid: True
+Missing columns: []
+Unexpected columns: []
+Invalid data types: []
+
+5. OUTLIER DETECTION
+-----------------------------------------------------------------
+age: 1 outlier(s) [150.0]
+weight_kg: 0 outlier(s) []
+blood_pressure: 1 outlier(s) [500]
+
+6. DATA VALUE VALIDATION
+-----------------------------------------------------------------
+Total invalid values: 3
+Overall valid: False
+
+age: 1 invalid value(s) [150.0]
+weight_kg: 0 invalid value(s) []
+blood_pressure: 1 invalid value(s) [500]
+gender: 1 invalid value(s) ['Unknown']
+hospital: 0 invalid value(s) []
+
+=================================================================
+END OF REPORT
+=================================================================
